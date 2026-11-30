@@ -19,13 +19,13 @@ h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; padding-top: 1rem; border-top: 1
 a { color: var(--accent); }
 ul { padding-left: 1.2rem; }
 </style>
-<script>/* a Turkish phone opens the Turkish page; ?lang=en keeps English */(function(){try{if(/[?&]lang=en/.test(location.search))return;var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";if(/^tr/i.test(l))location.replace("terms-tr.html"+location.hash);}catch(e){}})();</script>
+<script>/* opens the page in the phone's language; ?lang=en keeps English */(function(){try{if(/[?&]lang=en/.test(location.search))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();var c=/^zh/.test(l)?(/(hant|tw|hk|mo)/.test(l)?"zht":"zh"):l.slice(0,2);if(["tr","es","pt","fr","de","it","ru","ja","ko","zh","zht","id"].indexOf(c)>=0)location.replace("terms-"+c+".html"+location.hash);}catch(e){}})();</script>
 </head>
 <body>
 <main>
-<p class="lang"><a href="terms-tr.html">Türkçe</a></p>
+<p class="lang"><strong>English</strong> · <a href="terms-tr.html" hreflang="tr">Türkçe</a> · <a href="terms-es.html" hreflang="es">Español</a> · <a href="terms-pt.html" hreflang="pt">Português</a> · <a href="terms-fr.html" hreflang="fr">Français</a> · <a href="terms-de.html" hreflang="de">Deutsch</a> · <a href="terms-it.html" hreflang="it">Italiano</a> · <a href="terms-ru.html" hreflang="ru">Русский</a> · <a href="terms-ja.html" hreflang="ja">日本語</a> · <a href="terms-ko.html" hreflang="ko">한국어</a> · <a href="terms-zh.html" hreflang="zh">简体中文</a> · <a href="terms-zht.html" hreflang="zh-Hant">繁體中文</a> · <a href="terms-id.html" hreflang="id">Bahasa Indonesia</a></p>
 <h1>Flutter Path – Terms of Use</h1>
-<p class="meta">Effective date: 4 November 2026</p>
+<p class="meta">Effective date: 30 November 2026</p>
 
 <p>These terms apply when you play Flutter Path ("the game"), made by an independent developer based in Çanakkale, Türkiye ("we"). By playing, you agree to them. The store you downloaded the game from also applies its own terms, which take priority where they differ. On iOS, Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Standard Licensed Application End User License Agreement</a> applies as well.</p>
 
@@ -33,7 +33,7 @@ ul { padding-left: 1.2rem; }
 <p>We give you a personal, non-transferable licence to play the game for your own entertainment. Please don't cheat, reverse-engineer, resell or misuse the game, or try to disrupt it for others.</p>
 
 <h2>2. Coins, hints, shields, butterflies and wardrobe items</h2>
-<p>Coins (the in-game currency), hints, streak shields, butterflies, Garden Pass pollen and rewards, and wardrobe items (hats, colors, trails and garden scenes) are part of the game. They have no real-world value, cannot be exchanged for money and can only be used inside the game. They are stored on your device, so uninstalling the game removes them. One-time purchases ("Remove Ads", the Starter Pack and Pip's outfit sets) and Flutter Club can be restored with "Restore purchases" in the shop.</p>
+<p>Coins (the in-game currency), hints, streak shields, butterflies, Garden Pass pollen and rewards, and wardrobe items (hats, colors, trails and garden scenes) are part of the game. They have no real-world value, cannot be exchanged for money and can only be used inside the game. They are stored on your device, so uninstalling the game removes them. One-time purchases ("Remove Ads", the Starter Pack and Pip's outfit sets) can be restored with "Restore purchases" in the shop.</p>
 
 <h2>3. Purchases and refunds</h2>
 <p>Purchases are made through the Apple App Store or Google Play, and their refund policies apply. Bundles of coins, hints and shields, and the Garden Pass, are consumed when delivered. Where the law gives you a right to a refund or to withdraw from a purchase, nothing in these terms limits it.</p>
@@ -43,28 +43,19 @@ ul { padding-left: 1.2rem; }
 <li><strong>Outfit sets:</strong> Pip's Moonlight, Sakura and Crystal sets are one-time purchases of cosmetic items with no effect on puzzles.</li>
 </ul>
 
-<h2>4. Flutter Club subscription</h2>
-<ul>
-<li>Flutter Club is an optional subscription, monthly or yearly. While it is active: there are no ads between levels, the Garden Pass's Golden Path is open, levels give double coins, you get 3 free hints every day, a streak shield and a sure Epic butterfly every week, and you can find golden butterflies.</li>
-<li>The yearly plan may start with a free trial (3 days when this was written; the store shows the trial before you confirm). If you do not cancel at least 24 hours before the trial ends, the yearly price is charged when it ends.</li>
-<li>The price is shown in the store and in the game before you confirm. Payment is charged to your Apple ID or Google Play account at confirmation of purchase (for a trial, when the trial ends).</li>
-<li>The subscription renews automatically at the end of each month or year unless it is cancelled at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the end of the current period.</li>
-<li>You can manage or cancel the subscription in your App Store or Google Play account settings. Cancelling stops the next renewal; Flutter Club stays active until the end of the period you paid for.</li>
-</ul>
+<h2>4. Ads</h2>
+<p>The game shows ads unless you buy "Remove Ads", which turns off the ads between levels. Rewarded videos are always optional. See the <a href="privacy.html">Privacy Policy</a> for how ad partners handle data.</p>
 
-<h2>5. Ads</h2>
-<p>The game shows ads unless you buy "Remove Ads" or join Flutter Club, which turn off the ads between levels. Rewarded videos are always optional. See the <a href="privacy.html">Privacy Policy</a> for how ad partners handle data.</p>
-
-<h2>6. Changes and availability</h2>
+<h2>5. Changes and availability</h2>
 <p>We may update the game, change or rebalance items, and update these terms. We try to keep the game available but can't promise it will always be error-free.</p>
 
-<h2>7. Liability</h2>
+<h2>6. Liability</h2>
 <p>The game is provided "as is". To the extent the law allows, we are not liable for indirect losses or for loss of in-game items. Nothing here limits rights you have as a consumer under the laws of your country.</p>
 
-<h2>8. Law</h2>
+<h2>7. Law</h2>
 <p>These terms are governed by the laws of the Republic of Türkiye, without depriving you of the protection of mandatory consumer laws where you live.</p>
 
-<h2>9. Contact</h2>
+<h2>8. Contact</h2>
 <p>Questions: <a href="mailto:cankrs@gmail.com">cankrs@gmail.com</a></p>
 </main>
 </body>
